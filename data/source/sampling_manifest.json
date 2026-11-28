@@ -1,0 +1,29 @@
+{
+  "study_area": "Right-bank area of the Liangshui River Basin, Beijing",
+  "historical_waterlogging_locations": 141,
+  "positive_definition": "Grid cells within 125 m of the 141 recorded locations",
+  "positive_grid_count_before_spatial_gap": 3942,
+  "negative_definition": "Eligible grid cells at least 450 m from every recorded location",
+  "negative_sampling": "40/35/25 high/medium/low confidence allocation, proportional by 2 km spatial unit and dominant land-use class",
+  "class_ratio": "1:1 within every fold and repeat sample table",
+  "point_grid_inventory": {
+    "observed_points_file": "evaluation/observed_points_to_grid.csv",
+    "mapped_positive_grids_file": "evaluation/mapped_positive_grids.csv.gz",
+    "observed_point_count": 141,
+    "mapped_positive_grid_count": 3942
+  },
+  "spatial_cross_validation": {
+    "folds": 5,
+    "block_size_m": 2000,
+    "exclusion_buffer_m": 300,
+    "cross_partition_edges": "removed"
+  },
+  "published_sample_columns": ["ID", "label"],
+  "excluded_historical_columns": [
+    "train_target",
+    "sample_weight",
+    "negative_confidence",
+    "negative_confidence_score"
+  ],
+  "note": "Only hard binary labels enter training. No soft labels or confidence weights are included."
+}

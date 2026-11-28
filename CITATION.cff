@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: HTGAT for Urban Pluvial Flood Susceptibility Assessment
+message: Please cite the accompanying manuscript when using this software or data.
+type: software
+authors:
+  - family-names: Chen
+    given-names: Xiaoyou
+  - family-names: Ming
+    given-names: Dongping
+  - family-names: Xu
+    given-names: Mei
+repository-code: https://github.com/cxss0319/htgat-pluvial-flood-susceptibility
+date-released: 2026-09-17

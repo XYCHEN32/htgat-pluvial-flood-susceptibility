@@ -1,0 +1,22 @@
+{
+  "study_area": "Tongzhou District, Beijing",
+  "historical_waterlogging_locations": 13,
+  "classification_positive_definition": "Grid centroids within 125 m of an independent recorded location",
+  "classification_positive_grid_count": 3108,
+  "negative_definition": "Eligible grid centroids at least 450 m from every recorded location",
+  "negative_draws": 5,
+  "class_ratio": "1:1 within each evaluation draw",
+  "point_grid_inventory": {
+    "observed_points_file": "evaluation/observed_points_to_grid.csv",
+    "mapped_positive_grids_file": "evaluation/mapped_positive_grids.csv.gz",
+    "observed_point_count": 13,
+    "mapped_positive_grid_count": 3108
+  },
+  "point_evaluation": "Exact containing grid, external top-20 percent membership, and comparison with five locally matched background grids",
+  "label_use": "Evaluation only after frozen inference",
+  "external_training": false,
+  "external_fine_tuning": false,
+  "external_threshold_tuning": false,
+  "external_recalibration": false,
+  "external_output_head_optimization": false
+}

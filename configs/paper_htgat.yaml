@@ -1,0 +1,42 @@
+features:
+  - Main_Landuse
+  - Elevation
+  - NDVI
+  - P24P
+  - FP
+  - TPI
+  - Avg_Building_Height
+  - Pipe_Density
+
+model:
+  hidden_dim: 256
+  gat_heads: 4
+  dropout: 0.1
+  use_cnn: true
+  use_edge_attributes: true
+  fusion_mode: adaptive
+  use_relation_interaction: false
+  enabled_relations: [surface, drainage, river, adjacency]
+
+optimization:
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  maximum_epochs: 300
+  scheduler_step_size: 50
+  scheduler_gamma: 0.5
+  gradient_clip_norm: 1.0
+  validation_interval: 2
+  early_stopping_checks: 30
+  early_stopping_min_delta: 0.0001
+  threshold_low: 0.10
+  threshold_high: 0.90
+  threshold_step: 0.01
+
+cross_validation:
+  folds: [0, 1, 2, 3, 4]
+  repeats:
+    - {repeat: 1, sampling_seed: 3101, model_seed: 17}
+    - {repeat: 2, sampling_seed: 3102, model_seed: 29}
+    - {repeat: 3, sampling_seed: 3103, model_seed: 42}
+    - {repeat: 4, sampling_seed: 3104, model_seed: 71}
+    - {repeat: 5, sampling_seed: 3105, model_seed: 101}
